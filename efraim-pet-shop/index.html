@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efraim Pet Shop | Rações, farmácia pet e entrega grátis em Nova Iguaçu</title>
+<meta name="description" content="Efraim Pet Shop em Nova Iguaçu: rações, medicamentos, petiscos, brinquedos e acessórios, com entrega grátis. Lojas em Jardim Iguaçu, Santa Eugênia e Comendador Soares.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1565d8">
+<link rel="canonical" href="https://marinsdigital28-prog.github.io/marins-previas/efraim-pet-shop/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Efraim Pet Shop">
+<meta property="og:title" content="Efraim Pet Shop | Rações, farmácia pet e entrega grátis em Nova Iguaçu">
+<meta property="og:description" content="Efraim Pet Shop em Nova Iguaçu: rações, medicamentos, petiscos, brinquedos e acessórios, com entrega grátis. Lojas em Jardim Iguaçu, Santa Eugênia e Comendador Soares.">
+<meta property="og:url" content="https://marinsdigital28-prog.github.io/marins-previas/efraim-pet-shop/">
+<meta property="og:image" content="https://marinsdigital28-prog.github.io/marins-previas/efraim-pet-shop/img/fachada.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preload" as="image" href="img/loja-entrada-sm.webp" media="(max-width: 760px)">
+<link rel="preload" as="image" href="img/loja-entrada.webp" media="(min-width: 761px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{
+ --font-body:'Nunito',system-ui,sans-serif;--font-head:'Baloo 2','Nunito',sans-serif;--head-weight:800;
+ --bg:#f5f9ff;--ink:#0f2347;--muted:#4d5f80;--line:#dbe6f7;--card:#ffffff;--alt:#e9f2ff;
+ --accent:#1565d8;--accent-ink:#fff;--btn:#ffc928;--btn-ink:#0f2347;--btn-shadow:rgba(255,201,40,.75);
+ --header-bg:rgba(255,255,255,.92);--header-ink:#0f2347;--menu-bg:#0d3b8c;--menu-ink:#fff;
+ --hero-bg:#0d3b8c;--hero-ink:#fff;--hero-accent:#ffd84d;--chip-line:rgba(255,255,255,.4);
+ --hero-overlay:linear-gradient(90deg,rgba(9,40,100,.93) 0%,rgba(13,59,140,.7) 48%,rgba(13,59,140,.3) 100%),linear-gradient(0deg,rgba(9,40,100,.75),transparent 50%);
+ --ico-bg:#e3eeff;--ico-ink:#1565d8;--radius:24px;--btn-radius:999px;
+ --dark-bg:#0d3b8c;--dark-ink:#fff;
+ --final-overlay:linear-gradient(110deg,rgba(13,59,140,.94),rgba(21,101,216,.82) 60%,rgba(9,40,100,.9));
+ --footer-bg:#0a2a66;--footer-ink:#d6e3fb;--logo-radius:50%;
+ --before-final:#f5f9ff;
+}
+h1,h2{letter-spacing:-.01em}
+h2 em,h1 em{font-style:normal;color:var(--accent)}
+.hero h1 em{color:var(--hero-accent)}
+.btn{font-weight:800}
+.hero-photo{position:relative;display:none}
+@media(min-width:980px){
+ .hero-card{display:block}
+ .hero-photo{display:block}
+ .hero-photo .main{width:80%;margin-left:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:32px;border:7px solid #fff;box-shadow:var(--shadow-lg);transform:rotate(3deg)}
+ .hero-photo .sub{position:absolute;left:-4%;bottom:-5%;width:50%;aspect-ratio:1/1;object-fit:cover;border-radius:26px;border:6px solid #ffc928;box-shadow:var(--shadow-lg);transform:rotate(-6deg)}
+ .hero-photo .tag{position:absolute;right:-2%;top:-6%;background:#ffc928;color:#0f2347;font-family:var(--font-head);font-weight:800;padding:.8rem 1.1rem;border-radius:20px;transform:rotate(7deg);box-shadow:var(--shadow-md);text-align:center;line-height:1.05;animation:floaty 5s ease-in-out infinite}
+ .hero-photo .tag b{display:block;font-size:1.35rem}
+ .hero-photo .tag span{font-size:.8rem;font-weight:800}
+}
+.pawbg{position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(circle at 20% 30%,#fff 0 6px,transparent 7px),radial-gradient(circle at 70% 60%,#fff 0 8px,transparent 9px);background-size:180px 180px}
+.stat .n{color:var(--accent)}
+.pcard .ph{aspect-ratio:16/10;display:grid;place-items:center;background:linear-gradient(135deg,#e3eeff,#f5f9ff)}
+.pcard .ph .big{width:84px;height:84px;border-radius:26px;display:grid;place-items:center;background:var(--accent);color:#fff;transition:transform .4s var(--ease)}
+.pcard .ph .big .i{width:44px;height:44px}
+.pcard:hover .ph .big{transform:rotate(-8deg) scale(1.08)}
+.pcard:nth-child(2) .ph .big,.pcard:nth-child(5) .ph .big{background:#ffc928;color:#0f2347}
+.pcard:nth-child(3) .ph .big,.pcard:nth-child(6) .ph .big{background:#0d3b8c}
+.unit h3{font-size:1.2rem}
+.delivery-badge{display:inline-flex;align-items:center;gap:.5rem;background:#ffc928;color:#0f2347;font-weight:800;border-radius:999px;padding:.45rem .9rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PetStore", "name": "Efraim Pet Shop", "description": "Pet shop em Nova Iguaçu com rações, farmácia pet e entrega grátis.", "telephone": "+5521977207115", "address": {"@type": "PostalAddress", "streetAddress": "Rua Milton Silva - Jardim Iguaçu", "addressLocality": "Nova Iguaçu", "addressRegion": "RJ", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/efraimpetshop/"]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="prevbar">Prévia criada por <strong>Marins Digital</strong> — gostou? <a href="https://wa.me/5521987614456?text=Oi%2C%20Maicon%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Efraim%20Pet%20Shop%20e%20gostei.%20Quero%20saber%20mais." target="_blank" rel="noopener">Fale com a gente</a></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.jpg" alt="Logo Efraim Pet Shop" width="46" height="46"><span>Efraim<small>Pet Shop</small></span></a>
+    <nav class="nav" aria-label="Menu principal"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#galeria">Galeria</a><a href="#como-pedir">Como pedir</a><a href="#faq">Dúvidas</a><a href="#lojas">Lojas</a><a class="btn btn-primary btn-sm" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg width="18" height="18" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg> WhatsApp</a></nav>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Menu"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#galeria">Galeria</a><a href="#como-pedir">Como pedir</a><a href="#faq">Dúvidas</a><a href="#lojas">Lojas</a><a class="btn btn-wa" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="slides"><div class="slide on"><img src="img/loja-entrada-sm.webp" srcset="img/loja-entrada-sm.webp 800w, img/loja-entrada.webp 1600w" sizes="100vw" alt="Entrada de uma loja da Efraim Pet Shop" fetchpriority="high" style="object-position:center 45%"></div><div class="slide"><img data-src="img/fachada-sm.webp" data-srcset="img/fachada-sm.webp 800w, img/fachada.webp 1600w" sizes="100vw" alt="Fachada da Efraim Pet Shop" decoding="async" style="object-position:center 50%"></div><div class="slide"><img data-src="img/balcao-sm.webp" data-srcset="img/balcao-sm.webp 800w, img/balcao.webp 1600w" sizes="100vw" alt="Balcão de atendimento da Efraim Pet Shop" decoding="async" style="object-position:center 40%"></div></div>
+  <div class="hero-inner"><div class="wrap hero-grid has-card">
+    <div>
+      <span class="eyebrow fade-in">Pet shop em Nova Iguaçu · 3 lojas</span>
+      <h1><span class="h1-line" style="--n:0"><span>Tudo para quem</span></span><span class="h1-line" style="--n:1"><span><em>ama cuidar</em> do</span></span><span class="h1-line" style="--n:2"><span>seu pet</span></span></h1>
+      <p class="hero-sub fade-in d1">Rações, medicamentos, petiscos, brinquedos, acessórios e produtos de higiene. Farmácia pet completa e <strong>entrega grátis</strong> para você.</p>
+      <div class="actions fade-in d2">
+        <a class="btn btn-primary" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg width="18" height="18" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg> Pedir pelo delivery</a>
+        <a class="btn btn-outline" href="#lojas">Ver nossas lojas <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <ul class="chips fade-in d3"><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> Entrega grátis</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg> Rações</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg> Farmácia pet</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg> Acessórios</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/></svg> 3 lojas</li></ul>
+    </div>
+    <div class="hero-card fade-in d2">
+      <div class="hero-photo">
+        <img class="main" src="img/loja-entrada.webp" alt="Entrada de uma loja da Efraim Pet Shop" fetchpriority="high">
+        <img class="sub" src="img/clientes-pet-sm.webp" alt="Clientes com seu pet na Efraim Pet Shop" loading="lazy">
+        <div class="tag"><b>Entrega grátis</b><span>peça pelo WhatsApp</span></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="hero-dots"><button class="on" aria-label="Foto 1"></button><button class="" aria-label="Foto 2"></button><button class="" aria-label="Foto 3"></button></div>
+  <a class="scroll-cue" href="#sobre" aria-label="Rolar para baixo"></a>
+  <div class="wave "><svg viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0,110 C360,0 1080,0 1440,110 L1440,110 L0,110 Z"/></svg></div>
+</section>
+
+<section class="stats" aria-label="Destaques">
+  <div class="wrap"><div class="stats-grid stg" style="--cols:4">
+    <div class="stat"><div class="n"><span data-count="3">3</span></div><div class="l">lojas em Nova Iguaçu</div></div>
+    <div class="stat"><div class="n"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></div><div class="l">Entrega grátis</div></div>
+    <div class="stat"><div class="n"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></div><div class="l">Farmácia pet completa</div></div>
+    <div class="stat"><div class="n">8h–21h</div><div class="l">de segunda a sábado</div></div>
+  </div></div>
+</section>
+
+<section id="sobre">
+  <div class="wrap split">
+    <div class="split-media rv rv-left">
+      <img src="img/balcao-sm.webp" srcset="img/balcao-sm.webp 800w, img/balcao.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" alt="Atendente da Efraim Pet Shop no balcão da loja" loading="lazy" decoding="async" class="">
+      <div class="frame"></div>
+      <div class="float-badge"><strong>3</strong><span>lojas em Nova Iguaçu</span></div>
+    </div>
+    <div class="rv rv-right">
+      <span class="eyebrow">Sobre nós</span>
+      <h2>Mais do que <em>um pet shop</em></h2>
+      <p class="lead">Aqui na Efraim Pet Shop a gente escolhe atender bem todo mundo! Rações, medicamentos, petiscos, brinquedos, acessórios, produtos de higiene e muito mais para cães, gatos e outros pets.</p>
+      <p>Temos lojas em Jardim Iguaçu, Santa Eugênia e Comendador Soares, em Nova Iguaçu, com delivery e entrega grátis. É mais do que um pet shop: um lugar para cuidar de quem faz parte da família.</p>
+      <ul class="checks"><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg> Farmácia pet completa, com medicamentos e produtos de bem-estar</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg> Entrega grátis</li><li><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg> Três lojas em Nova Iguaçu</li></ul>
+      <div class="actions"><a class="btn btn-primary" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg width="18" height="18" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg> Falar com a Efraim</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="produtos">
+  <div class="wrap">
+    <div class="sec-head center rv rv-up"><span class="eyebrow">Produtos</span><h2>O que você encontra <em>aqui</em></h2><p>Consulte marcas, tamanhos e disponibilidade pelo WhatsApp.</p></div>
+    <div class="grid g3 stg"><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Alimentação</span><h3>Rações</h3><p>Rações para cães e gatos, de diversas marcas e linhas, incluindo opções premium e super premium.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20saber%20sobre%20ra%C3%A7%C3%B5es." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Saúde</span><h3>Farmácia pet</h3><p>Medicamentos, antipulgas, vermífugos e produtos para o bem-estar do seu pet. Use sempre com orientação veterinária.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20saber%20sobre%20a%20farm%C3%A1cia%20pet." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Diversão</span><h3>Petiscos e brinquedos</h3><p>Biscoitos, petiscos naturais, brinquedos e mimos para alegrar o seu melhor amigo.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20saber%20sobre%20petiscos%20e%20brinquedos." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Passeio e viagem</span><h3>Acessórios</h3><p>Guias, comedouros, bebedouros, caixas de transporte e capas de proteção para banco de carro.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20saber%20sobre%20acess%C3%B3rios." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/><line x1="10" x2="8" y1="5" y2="7"/><line x1="2" x2="22" y1="12" y2="12"/><line x1="7" x2="7" y1="19" y2="21"/><line x1="17" x2="17" y1="19" y2="21"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Dia a dia</span><h3>Higiene</h3><p>Areia higiênica, banheiros para gatos, tapetes e produtos de higiene para o dia a dia.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20saber%20sobre%20produtos%20de%20higiene." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article><article class="pcard"><div class="ph"><span class="big"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></span></div>
+    <div class="bd"><span class="eyebrow" style="font-size:.7rem;margin-bottom:.3rem">Comodidade</span><h3>Delivery com entrega grátis</h3><p>Peça pelo WhatsApp e receba em casa com entrega grátis.</p><a class="more" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido%20com%20entrega." target="_blank" rel="noopener">Pedir pelo WhatsApp <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></article></div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head center rv rv-up"><span class="eyebrow">Galeria</span><h2>Conheça a <em>Efraim</em></h2><p>Toque em uma foto para ampliar.</p></div>
+    <div class="masonry stg"><a href="img/fachada.webp" data-cat="" aria-label="Ampliar: Fachada da Efraim Pet Shop"><img src="img/fachada-sm.webp" alt="Fachada da Efraim Pet Shop" loading="lazy" decoding="async"><span class="cap">Fachada da Efraim Pet Shop</span><span class="zoom"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span></a>
+<a href="img/loja-entrada.webp" data-cat="" aria-label="Ampliar: Entrada da loja"><img src="img/loja-entrada-sm.webp" alt="Entrada da loja" loading="lazy" decoding="async"><span class="cap">Entrada da loja</span><span class="zoom"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span></a>
+<a href="img/balcao.webp" data-cat="" aria-label="Ampliar: Balcão de atendimento"><img src="img/balcao-sm.webp" alt="Balcão de atendimento" loading="lazy" decoding="async"><span class="cap">Balcão de atendimento</span><span class="zoom"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span></a>
+<a href="img/clientes-pet.webp" data-cat="" aria-label="Ampliar: Clientes com seu pet na Efraim"><img src="img/clientes-pet-sm.webp" alt="Clientes com seu pet na Efraim" loading="lazy" decoding="async"><span class="cap">Clientes com seu pet na Efraim</span><span class="zoom"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span></a>
+<a href="img/interior-origens.webp" data-cat="" aria-label="Ampliar: Interior da loja"><img src="img/interior-origens-sm.webp" alt="Interior da loja" loading="lazy" decoding="async"><span class="cap">Interior da loja</span><span class="zoom"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span></a></div>
+  </div>
+</section>
+
+<section class="alt" id="como-pedir">
+  <div class="wrap">
+    <div class="sec-head center rv rv-up"><span class="eyebrow">Como pedir</span><h2>Seu pedido em <em>4 passos</em></h2></div>
+    <div class="steps stg">
+      <div class="step"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Mande uma mensagem para a loja mais perto de você.</p></div>
+      <div class="step"><div class="num">2</div><h3>Diga o que precisa</h3><p>Conte o produto, a marca ou a quantidade. Se tiver dúvida, a equipe ajuda.</p></div>
+      <div class="step"><div class="num">3</div><h3>Receba com entrega grátis</h3><p>Peça pelo delivery e receba em casa com entrega grátis.</p></div>
+      <div class="step"><div class="num">4</div><h3>Ou visite uma loja</h3><p>Prefere vir até nós? Estamos em Jardim Iguaçu, Santa Eugênia e Comendador Soares.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais">
+  <div class="wrap split rev">
+    <div class="split-media rv rv-right"><img src="img/loja-entrada-sm.webp" srcset="img/loja-entrada-sm.webp 800w, img/loja-entrada.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" alt="Entrada de uma loja da Efraim Pet Shop" loading="lazy" decoding="async" class=""><div class="frame"></div>
+      <div class="float-badge"><strong><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></strong><span>entrega grátis</span></div></div>
+    <div>
+      <div class="sec-head rv rv-up"><span class="eyebrow">Diferenciais</span><h2>Por que a <em>Efraim</em></h2></div>
+      <div class="feats stg">
+        <div class="feat"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></div><div><h3>Entrega grátis</h3><p>Peça pelo delivery e receba seus produtos com entrega grátis.</p></div></div>
+        <div class="feat"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></div><div><h3>Farmácia pet completa</h3><p>Medicamentos e produtos de cuidado para diferentes necessidades do seu pet.</p></div></div>
+        <div class="feat"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/></svg></div><div><h3>Três lojas em Nova Iguaçu</h3><p>Jardim Iguaçu, Santa Eugênia e Comendador Soares, sempre perto de você.</p></div></div>
+        <div class="feat"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><h3>Atendimento pelo WhatsApp</h3><p>Tire dúvidas e faça seu pedido direto com a nossa equipe.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv rv-up"><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas <em>frequentes</em></h2></div>
+    <div class="faq stg">
+      <details><summary>Vocês fazem entrega?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>Sim. A Efraim tem delivery com entrega grátis. Chame no WhatsApp para fazer seu pedido.</p></div></details>
+      <details><summary>O que encontro na Efraim?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>Rações, medicamentos, petiscos, brinquedos, acessórios, produtos de higiene e muito mais.</p></div></details>
+      <details><summary>Onde ficam as lojas?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>Matriz em Jardim Iguaçu (Rua Milton Silva, em frente à Praça Zumbi dos Palmares), filial em Santa Eugênia (Av. Tancredo Neves, 3998) e loja em Comendador Soares (Estrada Luís Soares, 227).</p></div></details>
+      <details><summary>Qual o horário de funcionamento?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>De segunda a sábado, das 8h às 21h. Aos domingos as lojas ficam fechadas. Em feriados e datas especiais o horário pode mudar.</p></div></details>
+      <details><summary>Como faço um pedido?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>É só chamar no WhatsApp: (21) 97720-7115 (Jardim Iguaçu), (21) 97444-4255 (Santa Eugênia) ou (21) 98340-5733 (Comendador Soares).</p></div></details>
+      <details><summary>Vocês têm medicamentos para pets?<span class="pm"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary><div class="ans"><p>Sim, temos farmácia pet. Para medicamentos, siga sempre a orientação do veterinário.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="lojas">
+  <div class="wrap">
+    <div class="sec-head rv rv-up"><span class="eyebrow">Nossas lojas</span><h2>Encontre a Efraim <em>mais perto de você</em></h2></div>
+    <div class="grid g3 stg">
+      <div class="unit"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/></svg></div><div><h3>Matriz Jardim Iguaçu</h3><p>Rua Milton Silva – Jd. Iguaçu, Nova Iguaçu – RJ<br>(em frente à Praça Zumbi dos Palmares)</p><p><span class="delivery-badge"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> Entrega grátis</span></p><div class="links"><a href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp (21) 97720-7115</a></div></div></div>
+      <div class="unit"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/></svg></div><div><h3>Filial Santa Eugênia</h3><p>Av. Tancredo Neves, 3998 – Santa Eugênia, Nova Iguaçu – RJ</p><p><span class="delivery-badge"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> Entrega grátis</span></p><div class="links"><a href="https://wa.me/5521974444255?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp (21) 97444-4255</a></div></div></div>
+      <div class="unit"><div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/></svg></div><div><h3>Comendador Soares</h3><p>Estrada Luís Soares, 227 – Comendador Soares, Nova Iguaçu – RJ</p><div class="links"><a href="https://wa.me/5521983405733?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp (21) 98340-5733</a></div></div></div>
+    </div>
+    <div class="loc" style="margin-top:1.4rem">
+      <div class="hours rv rv-left"><h3><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Horário de funcionamento</h3><table><tr><td>Segunda a sábado</td><td>8h às 21h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table><small>Em feriados e datas especiais o horário pode mudar.</small>
+        <div class="actions"><a class="btn btn-primary" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg width="18" height="18" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg> Pedir no WhatsApp</a></div></div>
+      <div class="map rv rv-right"><iframe title="Mapa da Efraim Pet Shop em Jardim Iguaçu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Efraim%20Pet%20Shop%2C%20Rua%20Milton%20Silva%2C%20Jardim%20Igua%C3%A7u%2C%20Nova%20Igua%C3%A7u%20-%20RJ&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="insta alt" id="instagram">
+  <div class="wrap">
+    <div class="sec-head center rv rv-up"><div class="ig-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></div><span class="eyebrow">Instagram</span><h2>Siga <em>@efraimpetshop</em></h2><p>Dicas de cuidados, novidades e promoções no nosso Instagram.</p></div>
+    <div class="insta-grid stg">
+      <a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Ver no Instagram: Fachada da Efraim Pet Shop"><img src="img/fachada-sm.webp" alt="Fachada da Efraim Pet Shop" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Ver no Instagram: Entrada da loja"><img src="img/loja-entrada-sm.webp" alt="Entrada da loja" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Ver no Instagram: Balcão de atendimento"><img src="img/balcao-sm.webp" alt="Balcão de atendimento" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Ver no Instagram: Clientes com seu pet na Efraim"><img src="img/clientes-pet-sm.webp" alt="Clientes com seu pet na Efraim" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Ver no Instagram: Interior da loja"><img src="img/interior-origens-sm.webp" alt="Interior da loja" loading="lazy" decoding="async"></a>
+      <a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Abrir Instagram da Efraim Pet Shop" style="display:grid;place-items:center;background:linear-gradient(135deg,#f58529,#dd2a7b 50%,#8134af);color:#fff"><svg class="i" style="width:44px;height:44px" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+    </div>
+    <div class="actions" style="justify-content:center"><a class="btn btn-primary" href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg> Seguir no Instagram</a></div>
+  </div>
+</section>
+
+<section class="final" id="contato">
+  <div class="bg"><img src="img/fachada-sm.webp" srcset="img/fachada-sm.webp 800w, img/fachada.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async" class=""></div>
+  <div class="wave-top"><svg viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0,110 C360,0 1080,0 1440,110 L1440,110 L0,110 Z"/></svg></div>
+  <div class="wrap rv rv-up" style="padding-top:2rem">
+    <span class="eyebrow" style="color:#ffd84d">Vem pro Efraim!</span>
+    <h2>Chamaaa! Seu pet merece</h2>
+    <p>Faça seu pedido pelo WhatsApp e aproveite a entrega grátis.</p>
+    <div class="actions"><a class="btn btn-primary" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg width="18" height="18" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg> Pedir no WhatsApp</a><a class="btn btn-outline" href="#lojas">Ver lojas</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fbrand"><img src="img/logo.jpg" alt="Logo Efraim Pet Shop" width="46" height="46"><span>Efraim</span></div>
+        <p>Rações, medicamentos, petiscos, brinquedos, acessórios e produtos de higiene, com entrega grátis.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg></a>
+        </div>
+      </div>
+      <div><h3>Navegação</h3><ul><li><a href="#sobre">Sobre</a></li><li><a href="#produtos">Produtos</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#como-pedir">Como pedir</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#lojas">Lojas</a></li></ul></div>
+      <div><h3>Contato</h3><ul><li>Jardim Iguaçu · Santa Eugênia · Comendador Soares</li><li><a href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp (21) 97720-7115</a></li><li><a href="https://www.instagram.com/efraimpetshop/" target="_blank" rel="noopener">@efraimpetshop</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Efraim Pet Shop.</span><span>Prévia de site criada por <a href="https://wa.me/5521987614456?text=Oi%2C%20Maicon%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Efraim%20Pet%20Shop%20e%20gostei.%20Quero%20saber%20mais." target="_blank" rel="noopener">Marins Digital</a> · Nova Iguaçu/RJ · <a href="https://wa.me/5521987614456?text=Oi%2C%20Maicon%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Efraim%20Pet%20Shop%20e%20gostei.%20Quero%20saber%20mais." target="_blank" rel="noopener">(21) 98761-4456</a></span></div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/5521977207115?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Efraim%20Pet%20Shop%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.5 29l7.3-1.9c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.3 1.1 1.2-4.2-.2-.3a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg><span class="tip">Fale conosco no WhatsApp</span></a>
+<button class="to-top" aria-label="Voltar ao topo"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" aria-label="Fechar">×</button>
+  <button class="prev" aria-label="Foto anterior">‹</button>
+  <img alt="">
+  <button class="next" aria-label="Próxima foto">›</button>
+  <div class="cap"></div><div class="cnt"></div>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

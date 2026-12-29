@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reobote Burguer | Peça pelo app</title>
+<meta name="description" content="Faça seu pedido na Reobote Burguer, em Vila Operária, Nova Iguaçu. Escolha seus lanches e envie o pedido pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a0f04">
+<link rel="canonical" href="https://marinsdigital28-prog.github.io/marins-previas/reobote-pedidos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Reobote Burguer | Peça pelo app">
+<meta property="og:description" content="Escolha seus lanches e envie seu pedido para a Reobote Burguer pelo WhatsApp.">
+<meta property="og:url" content="https://marinsdigital28-prog.github.io/marins-previas/reobote-pedidos/">
+<meta property="og:image" content="https://marinsdigital28-prog.github.io/marins-previas/reobote-pedidos/img/f2.webp">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Reobote Burguer">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffaf2;--ink:#231708;--muted:#705941;--line:#f0dfc2;--accent:#b45309;--btn:#f59e0b;--gold:#fbbf24;--dark:#1a0f04;--ease:cubic-bezier(.22,.8,.25,1)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;background:#100a04}
+body{margin:0;background:#fffaf2;color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.4;padding-top:28px}
+button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #d97706;outline-offset:2px}
+img{max-width:100%}h1,h2,h3,h4,p{margin:0}h1,h2,h3,.brand,.price{font-family:Sora,Inter,sans-serif}
+a{color:inherit}
+.prevbar{position:fixed;inset:0 0 auto;height:28px;z-index:120;background:#100a04;color:#e8dccb;display:flex;align-items:center;justify-content:center;gap:4px;font-size:11px;white-space:nowrap}
+.prevbar strong{color:#fff}.prevbar a{color:#ffd166;font-weight:700;text-underline-offset:2px}
+.skip{position:fixed;top:-100px;left:10px;z-index:200;background:#fff;padding:8px}.skip:focus{top:32px}
+.app{max-width:720px;margin:auto;background:var(--bg);min-height:100vh;position:relative}
+.top{position:sticky;top:28px;z-index:30;background:rgba(26,15,4,.97);backdrop-filter:blur(14px);color:white;padding:12px 18px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;flex:1;min-width:0;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #f59e0b;background:#fff}
+.brand b{display:block;font-size:19px;font-weight:800;letter-spacing:-.04em;line-height:1.15}
+.brand small{display:flex;align-items:center;gap:3px;font:500 11px Inter,sans-serif;color:#e7d4ba;margin-top:3px}
+.iconbtn{position:relative;width:42px;height:42px;border-radius:50%;border:1px solid #ffffff26;background:#ffffff0d;color:#fff;display:grid;place-items:center;flex:none;transition:transform .2s}
+.iconbtn svg,.svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;right:-4px;top:-5px;min-width:20px;height:20px;padding:0 5px;border-radius:20px;background:var(--gold);color:var(--dark);font-size:11px;font-weight:800;display:grid;place-items:center;border:2px solid var(--dark)}
+main{padding-bottom:150px}
+.intro{background:linear-gradient(180deg,#1a0f04,#2c1a08);padding:4px 16px 18px;border-radius:0 0 28px 28px;color:white}
+.hero{position:relative;overflow:hidden;border-radius:23px;background:linear-gradient(115deg,#fbbf24,#f59e0b);color:#221405;min-height:184px;padding:20px;isolation:isolate}
+.hero:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#fff5d855;right:-48px;top:-25px;z-index:-1}
+.hero:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;border:1px solid #ffffff70;right:0;top:2px;z-index:-1}
+.hero-copy{position:relative;z-index:2;width:61%}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#23170812;padding:5px 9px;border-radius:99px;margin-bottom:10px}
+.hero h1{font-size:27px;line-height:1.04;letter-spacing:-.055em;font-weight:800}
+.hero h1 em{display:block;font-style:italic;color:#6b2d04}
+.hero button{margin-top:15px;border:0;background:#231708;color:#fffaf2;padding:10px 15px;border-radius:99px;font-weight:700;font-size:12px;display:flex;gap:8px;align-items:center}
+.hero-img{position:absolute;width:48%;aspect-ratio:1;right:-12px;top:50%;transform:translateY(-50%);object-fit:cover;border-radius:50%;border:4px solid #fff4d8;box-shadow:0 14px 30px #45240055;animation:float 5s ease-in-out infinite}
+.hero-dots{display:flex;justify-content:center;gap:5px;margin-top:10px}
+.hero-dots button{border:0;padding:0;width:6px;height:6px;border-radius:8px;background:#ffffff45;transition:all .3s}
+.hero-dots button.active{width:19px;background:var(--gold)}
+.search{position:relative;margin-top:13px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#8c7257;fill:none;stroke:currentColor;stroke-width:2}
+.search input{width:100%;height:46px;border:0;border-radius:14px;padding:0 14px 0 42px;background:#fffaf2;color:var(--ink);font-size:16px;outline:none}
+.search input::placeholder{font-size:13px;color:#846f59}
+.info-strip{display:flex;justify-content:space-between;gap:8px;padding:13px 18px 11px;color:var(--muted);font-size:11px;font-weight:600}
+.info-strip span{display:flex;align-items:center;gap:5px}
+.info-strip svg{width:15px;height:15px;color:var(--accent);flex:none}
+.tabs{position:sticky;top:98px;z-index:25;background:rgba(255,250,242,.97);backdrop-filter:blur(12px);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 15px;font-size:12px;font-weight:700;transition:background .25s,color .25s,transform .2s;color:#5d452d}
+.tab.active{background:#231708;border-color:#231708;color:#fff;box-shadow:0 5px 12px #23170820}
+.menu{padding:18px 16px 0}
+.menu-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:13px;gap:8px}
+.menu-head h2{font-size:21px;letter-spacing:-.04em}
+.menu-head span{font-size:11px;color:var(--muted);padding-bottom:3px}
+.category+.category{margin-top:24px}
+.category h3.cat-title{font-size:18px;letter-spacing:-.03em;margin:0 0 12px}
+.products{display:grid;gap:12px}
+.product{display:flex;gap:12px;background:#fff;border:1px solid #f1e3cc;border-radius:19px;padding:10px;box-shadow:0 5px 18px #4b2c0807;transition:border-color .25s,box-shadow .25s;animation:rise .45s var(--ease) both;animation-delay:calc(var(--n,0)*40ms)}
+.product.in-cart{border-color:#f59e0b;box-shadow:0 7px 20px #b4530914}
+.ph{position:relative;flex:none;width:108px;min-height:112px;border-radius:13px;overflow:hidden;background:#fdeed3;align-self:stretch}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.product:hover .ph img{transform:scale(1.06)}
+.illustrative{position:absolute;bottom:0;inset-inline:0;background:#1a0f04cc;color:white;font-size:8px;text-align:center;padding:3px}
+.details{flex:1;min-width:0;display:flex;flex-direction:column;padding:2px 0}
+.details h3{font-size:14px;line-height:1.25;letter-spacing:-.02em;font-weight:700}
+.desc{font-size:12px;color:var(--muted);line-height:1.45;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.desc.expanded{display:block}
+.more{align-self:flex-start;border:0;background:none;padding:2px 0;color:var(--accent);font-size:11px;font-weight:600}
+.tag{display:inline-block;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;background:#fdeed3;color:#92400e;border-radius:5px;padding:2px 5px;margin-bottom:4px;align-self:flex-start}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.price{font-size:15px;font-weight:800;white-space:nowrap;letter-spacing:-.03em}
+.price small{display:block;font:500 10px Inter,sans-serif;color:var(--muted);letter-spacing:0}
+.price del{display:block;font:500 10px Inter,sans-serif;color:var(--muted)}
+.stepper{display:flex;align-items:center;gap:3px;margin-left:auto}
+.stepper button{width:32px;height:32px;border-radius:10px;border:1px solid var(--line);background:#fffaf2;display:grid;place-items:center;font-size:20px;line-height:1;font-weight:500;transition:transform .15s,background .2s}
+.stepper button.plus{background:var(--btn);border-color:var(--btn);color:#1c1206;box-shadow:0 3px 8px #f59e0b40}
+.stepper button:disabled{opacity:.38;cursor:default}
+.stepper output{min-width:18px;text-align:center;font-weight:700;font-size:13px;font-variant-numeric:tabular-nums}
+button:active:not(:disabled){transform:scale(.94)}
+.install{margin:24px 16px 0;padding:16px;border-radius:20px;background:#fdeed3;display:flex;align-items:center;gap:12px}
+.install img{width:45px;height:45px;border-radius:12px}
+.install div{flex:1}.install b{display:block;font-size:13px}.install p{font-size:11px;color:var(--muted);margin-top:3px}
+.install button{border:0;background:#231708;color:#fff;border-radius:99px;padding:9px 12px;font-size:11px;font-weight:700}
+footer{padding:24px 18px 0;text-align:center;color:var(--muted);font-size:11px;line-height:1.7}
+footer b{color:var(--ink);font-family:Sora,sans-serif;font-size:13px}
+.floating{position:fixed;z-index:40;bottom:calc(14px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,150%);width:min(calc(100% - 28px),690px);border:0;border-radius:17px;background:#231708;color:#fff;padding:12px 14px;display:flex;align-items:center;gap:11px;box-shadow:0 12px 30px #1a0f0455;transition:transform .4s var(--ease),visibility .4s;visibility:hidden}
+.floating.show{transform:translate(-50%,0);visibility:visible}
+.float-count{background:var(--btn);color:#1c1206;min-width:32px;height:32px;padding:0 6px;border-radius:10px;display:grid;place-items:center;font-weight:800}
+.floating .label{text-align:left;flex:1;font-weight:700;font-size:14px}
+.floating .label small{display:block;color:#e4cfb4;font-size:10px;font-weight:400}
+.floating .amount{font-family:Sora,sans-serif;font-weight:700;color:var(--gold);font-size:15px}
+.overlay{position:fixed;inset:0;background:#100a0499;z-index:70;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;backdrop-filter:blur(3px)}
+.overlay.open{opacity:1;visibility:visible}
+.cart{position:fixed;z-index:80;top:28px;bottom:0;left:50%;width:100%;max-width:720px;background:var(--bg);transform:translate(-50%,100%);visibility:hidden;transition:transform .42s var(--ease),visibility .42s;display:flex;flex-direction:column}
+.cart.open{transform:translate(-50%,0);visibility:visible}
+.cart-head{background:var(--dark);color:#fff;padding:13px 16px;display:flex;align-items:center;gap:12px;flex:none}
+.cart-head h2{font-size:19px;letter-spacing:-.03em;flex:1}.cart-head p{color:#e7d4ba;font-size:11px;margin-top:2px}
+.cart-head img{width:38px;height:38px;border-radius:50%}
+.cart-scroll{overflow-y:auto;overscroll-behavior:contain;padding:16px;flex:1}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px;margin-bottom:13px}
+.panel h3{font-size:14px;letter-spacing:-.02em;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.clear{border:0;background:none;color:var(--accent);font:600 11px Inter,sans-serif;padding:2px}
+.cart-item{display:flex;align-items:center;gap:10px;padding:10px 0}
+.cart-item:first-of-type{padding-top:0}.cart-item:last-child{padding-bottom:0}
+.cart-item+.cart-item{border-top:1px solid #f5ead8}
+.cart-item img{width:54px;height:54px;object-fit:cover;border-radius:12px;flex:none}
+.ci-info{flex:1;min-width:0}.ci-info b{display:block;font-size:12px;line-height:1.25}.ci-info span{display:block;color:var(--accent);font-weight:700;font-size:12px;margin-top:4px}
+.cart-item .stepper button{width:28px;height:28px;border-radius:8px;font-size:17px}
+.options{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px;padding-left:64px}
+.options option,.options{font-size:11px}
+.field{display:block;margin-top:11px;font-size:12px;font-weight:600}
+.field>span small{font-weight:400;color:var(--muted)}
+.field input,.field textarea,.field select{display:block;width:100%;margin-top:5px;border:1px solid #e9d9bf;background:#fffdf9;border-radius:11px;padding:11px 12px;color:var(--ink);font-size:16px;min-height:44px;transition:border .2s,box-shadow .2s}
+.field textarea{resize:vertical;min-height:76px}
+.field input::placeholder,.field textarea::placeholder{font-size:13px;color:#9b8873}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:#d97706;box-shadow:0 0 0 3px #f59e0b26}
+.field.invalid input,.field.invalid textarea{border-color:#c2410c;background:#fff7ed}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.choices.three{grid-template-columns:repeat(3,1fr)}
+.choice{position:relative;cursor:pointer}
+.choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.choice span{display:flex;align-items:center;justify-content:center;gap:7px;min-height:45px;border:1px solid #e9d9bf;border-radius:12px;padding:8px;background:#fffdf9;font-size:12px;font-weight:700;transition:all .2s;text-align:center}
+.choice svg{width:18px;height:18px;flex:none}
+.choice input:checked+span{background:#231708;border-color:#231708;color:#fff;box-shadow:0 4px 10px #23170818}
+.choice input:focus-visible+span{outline:3px solid #f59e0b;outline-offset:2px}
+.pickup{margin-top:12px;background:#fdeed3;border-radius:12px;padding:12px;font-size:12px;color:#5d452d}
+.summary{display:flex;justify-content:space-between;gap:10px;margin:7px 0;font-size:12px;color:var(--muted)}
+.summary.total{border-top:1px dashed var(--line);padding-top:12px;margin-top:12px;color:var(--ink);font-family:Sora,sans-serif;font-size:16px;font-weight:800}
+.note{font-size:11px;color:var(--muted);line-height:1.5;margin-top:8px}
+.cart-footer{background:#fffaf2;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));flex:none;box-shadow:0 -8px 24px #23170808}
+.finish{width:100%;border:0;border-radius:14px;background:#218c45;color:#fff;padding:15px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:800;font-size:14px;box-shadow:0 6px 16px #218c4533}
+.finish span{display:flex;align-items:center;gap:8px}.finish svg{width:20px;height:20px}
+.finish:disabled{opacity:.5;cursor:default}
+.mini-note{text-align:center;font-size:10px;color:var(--muted);margin-top:7px}
+.error{background:#fff1e8;color:#a33312;border:1px solid #f3c5ad;border-radius:12px;padding:11px 12px;margin-bottom:12px;font-size:12px;font-weight:600}
+.empty{text-align:center;padding:35px 15px;color:var(--muted)}
+.empty .big{font-size:42px;margin-bottom:10px}
+.primary{border:0;background:var(--btn);color:#1c1206;border-radius:99px;padding:12px 18px;font-weight:700;margin-top:14px}
+dialog{border:0;border-radius:22px;padding:22px;width:min(90%,380px);background:#fffaf2;color:var(--ink);box-shadow:0 25px 80px #0005}
+dialog::backdrop{background:#100a04a6;backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .3s var(--ease)}
+dialog h3{font-size:19px;margin-bottom:10px}dialog p{color:var(--muted);font-size:13px;line-height:1.6}
+.size{display:flex;align-items:center;justify-content:space-between;width:100%;padding:13px 14px;margin-top:8px;border:1px solid var(--line);background:white;border-radius:12px;font-weight:700}
+.size:active{background:#fdeed3}
+.secondary{width:100%;background:none;border:0;padding:12px;margin-top:8px;color:var(--muted);font-weight:600}
+.toast{position:fixed;z-index:110;left:50%;bottom:90px;transform:translate(-50%,20px);background:#231708;color:white;padding:10px 15px;border-radius:99px;font-size:12px;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+body.lock{overflow:hidden}
+.fly{position:fixed;z-index:100;width:40px;height:40px;border-radius:50%;object-fit:cover;pointer-events:none;border:2px solid #fbbf24}
+.bump{animation:bump .38s var(--ease)}
+.link-fallback{display:block;text-align:center;margin-top:10px;color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+@keyframes float{0%,100%{transform:translateY(-50%) rotate(-5deg)}50%{transform:translateY(-54%) rotate(2deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes bump{40%{transform:scale(1.035)}100%{transform:translate(-50%,0)}}
+.badge.bump,#headerCart.bump{animation:bounce .35s var(--ease)}
+@keyframes bounce{40%{transform:scale(1.2)}100%{transform:none}}
+.intro{animation:rise .5s var(--ease) both}
+@media(min-width:721px){body{background:#2a1b0d}.app{box-shadow:0 0 80px #0006}.prevbar{font-size:12px}.products{grid-template-columns:1fr}.hero{min-height:230px}.hero h1{font-size:38px}}
+@media(max-width:360px){.ph{width:88px}.hero h1{font-size:23px}.hero{padding:16px}.choices.three .choice span{font-size:11px;padding:6px 3px}.prevbar{font-size:10px}.info-strip{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="prevbar">Prévia criada por <strong>Marins Digital</strong> — gostou? <a href="https://wa.me/5521987614456?text=Oi%2C%20Maicon%21%20Vi%20a%20pr%C3%A9via%20do%20app%20da%20Reobote%20Burguer%20e%20gostei.%20Quero%20saber%20mais." target="_blank" rel="noopener">Fale com a gente</a></div>
+<div class="app" id="app">
+<header class="top" id="top">
+ <a class="brand" href="./"><img src="img/logo.jpg" alt="Logo Reobote Burguer" width="46" height="46"><span><b>Reobote Burguer</b><small>Vila Operária, Nova Iguaçu</small></span></a>
+ <button class="iconbtn" id="installTop" aria-label="Instalar aplicativo" title="Instalar aplicativo"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg></button>
+ <button class="iconbtn" id="headerCart" data-open-cart aria-label="Abrir carrinho"><svg viewBox="0 0 24 24"><path d="M6 8h12l1 13H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge count" hidden>0</span></button>
+</header>
+<main id="conteudo">
+<section class="intro">
+ <div class="hero">
+  <div class="hero-copy"><span class="kicker">Hambúrguer artesanal</span><h1>Explosão de sabor<em>em cada mordida</em></h1><button id="heroCombo">Ver combos <span aria-hidden="true">→</span></button></div>
+  <img class="hero-img" id="heroImg" src="img/f6-sm.webp" alt="X-burguer da Reobote Burguer" fetchpriority="high">
+ </div>
+ <div class="hero-dots" id="heroDots" role="group" aria-label="Fotos da Reobote"></div>
+ <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="search" placeholder="O que você quer pedir hoje?" aria-label="Buscar no cardápio" autocomplete="off"></label>
+</section>
+<div class="info-strip">
+ <span><svg class="svg" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M5 18h11M3 7h4l3 8h8l3-6h-7M14 5h3l1 4"/></svg>Delivery e retirada</span>
+ <span><svg class="svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Quarta a domingo</span>
+ <span>Mínimo R$ 15,00</span>
+</div>
+<nav class="tabs" id="tabs" aria-label="Categorias do cardápio"></nav>
+<section class="menu" id="cardapio" aria-label="Cardápio">
+ <div class="menu-head"><h2 id="menuTitle">Nosso cardápio</h2><span id="menuCount"></span></div>
+ <div id="products" aria-live="polite"></div>
+</section>
+<section class="install"><img src="img/logo.jpg" alt=""><div><b>A Reobote no seu celular</b><p>Adicione o app à tela inicial e peça mais rápido.</p></div><button id="installBtn">Instalar</button></section>
+<footer><b>Reobote Burguer</b><br>Rua Dona Clara de Araújo, 1739 – Vila Operária, Nova Iguaçu – RJ<br><a href="https://www.instagram.com/reoboteburguer_/" target="_blank" rel="noopener">@reoboteburguer_</a> · <a href="https://instadelivery.com.br/reoboteburguer" target="_blank" rel="noopener">Cardápio Instadelivery</a><br><a href="../reobote-burguer/">Visitar o site da Reobote</a></footer>
+</main>
+</div>
+<button class="floating" id="floating" data-open-cart aria-label="Ver carrinho"><span class="float-count" id="floatCount">0</span><span class="label">Ver meu pedido<small id="floatMode">Entrega ou retirada</small></span><span class="amount" id="floatTotal">R$ 0,00</span><svg class="svg" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+
+<div class="overlay" id="overlay"></div>
+<section class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" inert>
+ <div class="cart-head"><button class="iconbtn" id="back" aria-label="Voltar ao cardápio"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><div style="flex:1"><h2 id="cartTitle">Meu pedido</h2><p>Reobote Burguer</p></div><img src="img/logo.jpg" alt=""></div>
+ <div class="cart-scroll" id="cartScroll">
+ <div class="error" id="error" role="alert" hidden></div>
+ <div class="panel"><h3>Seus itens <button class="clear" id="clear">Limpar</button></h3><div id="cartItems"></div></div>
+ <form id="orderForm" novalidate>
+ <div class="panel">
+ <h3>Como você prefere receber?</h3>
+ <div class="choices">
+ <label class="choice"><input type="radio" name="mode" value="Entrega" checked><span><svg class="svg" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M5 18h11M3 7h4l3 8h8l3-6h-7"/></svg>Entrega</span></label>
+ <label class="choice"><input type="radio" name="mode" value="Retirada na loja"><span><svg class="svg" viewBox="0 0 24 24"><path d="M3 9h18l-2-5H5L3 9Zm2 0v11h14V9M9 20v-6h6v6"/></svg>Retirada na loja</span></label>
+ </div>
+ <label class="field"><span>Seu nome</span><input id="name" name="name" autocomplete="name" placeholder="Como podemos chamar você?" maxlength="80" required></label>
+ <div id="addressFields">
+ <div class="row" style="grid-template-columns:2fr 1fr">
+ <label class="field"><span>Rua / avenida</span><input id="address" name="address" autocomplete="address-line1" placeholder="Nome da rua" maxlength="140"></label>
+ <label class="field"><span>Número</span><input id="number" name="number" placeholder="Nº" maxlength="20"></label>
+ </div>
+ <label class="field"><span>Bairro</span><input id="bairro" name="bairro" autocomplete="address-level3" placeholder="Seu bairro" maxlength="80"></label>
+ <label class="field"><span>Complemento / referência <small>(opcional)</small></span><input id="complement" name="complement" autocomplete="address-line2" placeholder="Ex.: casa, apartamento, ponto de referência" maxlength="140"></label>
+ </div>
+ <div class="pickup" id="pickup" hidden><b>Retire na Reobote Burguer</b><br>Rua Dona Clara de Araújo, 1739 – Vila Operária, Nova Iguaçu – RJ</div>
+ </div>
+ <div class="panel"><h3>Forma de pagamento</h3>
+ <div class="choices three">
+ <label class="choice"><input type="radio" name="payment" value="Pix"><span>Pix</span></label>
+ <label class="choice"><input type="radio" name="payment" value="Cartão"><span>Cartão</span></label>
+ <label class="choice"><input type="radio" name="payment" value="Dinheiro"><span>Dinheiro</span></label>
+ </div>
+ <div id="cashFields" hidden>
+ <div class="choices" style="margin-top:12px">
+ <label class="choice"><input type="radio" name="changeMode" value="no" checked><span>Não preciso de troco</span></label>
+ <label class="choice"><input type="radio" name="changeMode" value="yes"><span>Preciso de troco</span></label>
+ </div>
+ <label class="field" id="changeField" hidden><span>Troco para quanto?</span><input id="change" name="change" inputmode="decimal" placeholder="Ex.: 50,00" maxlength="12"></label>
+ </div>
+ </div>
+ <div class="panel"><h3><label for="obs">Observações</label></h3><label class="field" style="margin:0"><textarea id="obs" name="obs" maxlength="500" placeholder="Ex.: sem cebola, molho à parte ou outro detalhe..."></textarea></label></div>
+ <div class="panel"><h3>Resumo do pedido</h3>
+ <div class="summary"><span>Subtotal dos itens</span><span id="subtotal">R$ 0,00</span></div>
+ <div class="summary"><span id="deliveryLabel">Entrega</span><span id="deliveryFee">A confirmar pela loja</span></div>
+ <div class="summary total"><span id="totalLabel">Total dos itens</span><span id="total">R$ 0,00</span></div>
+ <p class="note" id="feeNote">A taxa de entrega será confirmada pela Reobote no WhatsApp. Pedido mínimo de R$ 15,00.</p>
+ </div>
+ </form>
+ <div id="sent" class="panel" hidden><h3>Finalize no WhatsApp</h3><p class="note">Seu pedido só será enviado depois que você confirmar o envio da mensagem no WhatsApp.</p><a class="link-fallback" id="sentLink" target="_blank" rel="noopener">Abrir pedido no WhatsApp</a></div>
+ </div>
+ <div class="cart-footer"><button class="finish" id="finish" type="submit" form="orderForm"><span><svg class="svg" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.2A8.5 8.5 0 1 1 21 11.5Z"/></svg>Finalizar pedido</span><span id="finishTotal">R$ 0,00</span></button><p class="mini-note">Você revisa e envia seu pedido pelo WhatsApp.</p></div>
+</section>
+
+<dialog id="sizeDialog"><h3 id="sizeTitle">Escolha o tamanho</h3><p>Selecione uma opção para adicionar ao pedido.</p><div id="sizes"></div><button class="secondary" data-close>Cancelar</button></dialog>
+<dialog id="installDialog"><h3>Instale o app da Reobote</h3><p id="installText"></p><button class="primary" data-close style="width:100%">Entendi</button></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Ative o JavaScript para montar seu pedido ou chame a Reobote no WhatsApp (21) 96538-2229.</p></noscript>
+<script>
+const DATA={"categories":["Hambúrgueres","Batatas","Petiscos","Artesanais","Combos","Especiais","Caixas","Açaí","Bebidas","Cachorro-quente"],"items":[{"id":"1","cat":0,"name":"X-Burguer","desc":"Pão, carne, queijo, vinagrete, alface e molhos.","price":9,"variants":[],"img":"img/p1.webp"},{"id":"2","cat":0,"name":"Duplo steak","desc":"Pão, 2 steak de frango empanado, 2 fatias de queijo, salada fresca e molhos.","price":16,"variants":[],"img":null},{"id":"3","cat":0,"name":"Duplo chiken","desc":"Pão, 2 hambúrguer de frango empanado, queijo, salada e molhos","price":18,"variants":[],"img":"img/p3.webp"},{"id":"4","cat":0,"name":"Reobote Fish","desc":"Delicioso filé de peixe empanado(tilapia), creme cheese, queijo, salada fresca, molho especial.","price":13,"variants":[],"img":"img/p4.webp"},{"id":"5","cat":0,"name":"X-Onion","desc":"Pão, carne, queijo, anel de cebola, alface e molhos.","price":13,"variants":[],"img":"img/p5.webp"},{"id":"6","cat":0,"name":"X-Bacon","desc":"Pão, carne, queijo, bacon, vinagrete, alface, batata palha e molhos.","price":13,"variants":[],"img":"img/p6.webp"},{"id":"7","cat":0,"name":"X-Tudo","desc":"Pão, carne, queijo, ovo, bacon, calabresa, vinagrete, alface, batata palha e molhos.","price":13,"variants":[],"img":"img/p7.webp"},{"id":"8","cat":0,"name":"X-Tudo de frango empanado","desc":"Pão, frango empanado, queijo, ovo, bacon, calabresa, vinagrete, alface, batata palha e molhos.","price":15,"variants":[],"new":true,"img":"img/p8.webp"},{"id":"9","cat":0,"name":"X-Duplo","desc":"Pão, 02 carnes, 02 ovos, bacon, calabresa, queijo, vinagrete, batata palha, salada e molhos.","price":18,"variants":[],"img":"img/p9.webp"},{"id":"10","cat":0,"name":"X-Montanha","desc":"Pão, 03 carnes, 02 ovos, queijo, Bacon, calabresa, vinagrete, salada, batata palha e molhos.","price":21,"variants":[],"img":"img/p10.webp"},{"id":"11","cat":0,"name":"X-Picanha","desc":"Pão, carne de picanha 120g, queijo, ovo, bacon, salada, batata palha e molhos.","price":18,"variants":[],"img":"img/p11.webp"},{"id":"12","cat":0,"name":"Triplo cheddar bacon","desc":"Pão, 03 carnes, 03 fatias de queijo, bacon, salada e molhos.","price":18,"variants":[],"img":"img/p12.webp"},{"id":"13","cat":0,"name":"Triplo cheddar onion","desc":"Pão, 03 carnes, 03 fatias de queijo, bacon, anel de cebola, salada e molhos.","price":20,"variants":[],"img":"img/p13.webp"},{"id":"14","cat":1,"name":"Batata Simples","desc":"Escolha o Tamanho","price":10,"variants":[{"name":"Pequena","price":10},{"name":"Média","price":15},{"name":"Grande","price":20}],"img":"img/p14.webp"},{"id":"15","cat":1,"name":"Batata Maluca","desc":"Escolha o Tamanho","price":17,"variants":[{"name":"Média","price":17},{"name":"Grande","price":25},{"name":"Especial","price":35}],"img":"img/p15.webp"},{"id":"16","cat":2,"name":"Anel de Cebola C/ Cheddar e Bacon","desc":"Porção com 20 Anéis","price":25,"variants":[],"img":"img/p16.webp"},{"id":"17","cat":2,"name":"Frango a Passarinho","desc":"","price":21,"variants":[],"img":"img/p17.webp"},{"id":"18","cat":2,"name":"Frango a Passarinho com Batata","desc":"","price":30,"variants":[],"img":"img/p18.webp"},{"id":"19","cat":2,"name":"Fritas com Calabresa","desc":"Batata grande com calabresa","price":25,"variants":[],"img":"img/p19.webp"},{"id":"20","cat":3,"name":"Duplo cheddar","desc":"Duas carnes artesanais de 100g cada, queijo, cheddar,","price":21,"variants":[],"img":"img/p20.webp"},{"id":"21","cat":3,"name":"Duplo cream cheese","desc":"Duas carnes artesanais de 100g cada, queijo, cream cheese.","price":22,"variants":[],"img":"img/p21.webp"},{"id":"22","cat":3,"name":"França 180g","desc":"Pão de brioche, 01 came bovina de 180g. bacon, queja, salada, maionese da casa","price":22,"variants":[],"img":"img/p22.webp"},{"id":"23","cat":3,"name":"Duplo frança 180g","desc":"Pão de brioche, 02 carnes de 180g cada 02 fatias de queijo, bacon, salada, maionese da casa","price":35,"variants":[],"img":"img/p23.webp"},{"id":"24","cat":3,"name":"Trio frança","desc":"01 França 180g, batata frita e coquinha","price":28,"variants":[],"img":"img/p24.webp"},{"id":"25","cat":4,"name":"Combo 1","desc":"X-tudo, batata frita e guaravita","price":16,"variants":[],"img":"img/p25.webp"},{"id":"26","cat":4,"name":"Combo kids","desc":"2 x-burguer, batata frita, 10 nuggets, 1 guaraná antártica de 1lt","price":35,"variants":[],"img":"img/p26.webp"},{"id":"27","cat":4,"name":"Combo 2","desc":"X-duplo, batata frita e guaravita","price":22,"variants":[],"img":"img/p27.webp"},{"id":"28","cat":4,"name":"Combo 3","desc":"X-montanha, batata frita e guaravita","price":28,"variants":[],"img":"img/p28.webp"},{"id":"29","cat":4,"name":"Combo 4","desc":"X-tudo artesanal, batata frita e coca 200 ml","price":28,"variants":[],"img":"img/p29.webp"},{"id":"30","cat":4,"name":"Combo 5","desc":"X-onion, batata frita+guaravita.","price":20,"variants":[],"img":"img/p30.webp"},{"id":"31","cat":5,"name":"Triplo cheddar","desc":"Pao, 3 carnes, 3 fatias de queijo cheddar, salada e molhos","price":18,"variants":[],"img":"img/p31.webp"},{"id":"32","cat":6,"name":"Caixa 1","desc":"02 X-tudo, batata frita, calabresa + 01 guaraná de 1L.","price":46,"variants":[],"img":"img/p32.webp"},{"id":"33","cat":6,"name":"Caixa kids","desc":"2x burguer, 10 nuggets, batata frita, guaraná antártica de 1 lt","price":35,"variants":[],"img":null},{"id":"34","cat":6,"name":"Caixa 3","desc":"6 X tudo, 10 nuggets, 10 anéis de cebola, batata frita e calabresa+guaraná antártica de 1, 5.","price":100,"variants":[],"img":"img/p34.webp"},{"id":"35","cat":6,"name":"Caixa 2","desc":"03 X-tudo, 10 anéis de cebola, 10 nuguetes, batata frita + 01 guaraná de 1L.","price":65,"variants":[],"img":"img/p35.webp"},{"id":"36","cat":6,"name":"Caixa mista","desc":"1duplo cheddar 1 chiken burguer Batata+cheddar e creme cheese+1 guaraná 1lt","price":50,"variants":[],"img":null},{"id":"37","cat":6,"name":"Caixa com salgadinhos","desc":"Batata média, linguiça calabresa, 20 salgadinhos variados+guaraná de 1lt.","price":50,"variants":[],"img":null},{"id":"38","cat":7,"name":"Açaí de 500ml","desc":"Granola, amendoim, chocobol, flocos de arroz e jujuba.","price":17,"variants":[],"img":"img/p38.webp"},{"id":"39","cat":7,"name":"Açaí 300ml","desc":"Granola, amendoim, chocobol, flocos de arroz, jujuba. Calda de morango, chocolate e leite condensado.","price":13,"variants":[],"img":"img/p39.webp"},{"id":"40","cat":8,"name":"Água","desc":"","price":2.5,"variants":[],"img":"img/p40.webp"},{"id":"41","cat":8,"name":"Água com gás","desc":"","price":4,"variants":[],"img":"img/p41.webp"},{"id":"42","cat":8,"name":"Guaravita","desc":"","price":3,"variants":[],"img":"img/p42.webp"},{"id":"43","cat":8,"name":"Coca-Cola lata","desc":"","price":7,"variants":[],"img":"img/p43.webp"},{"id":"44","cat":8,"name":"Guaraná 1 litro","desc":"","price":7,"variants":[],"img":"img/p44.webp"},{"id":"45","cat":8,"name":"Coca-Cola 2 L","desc":"","price":14,"variants":[],"img":"img/p45.webp"},{"id":"46","cat":8,"name":"Morango ao Leite 500ml","desc":"","price":15,"variants":[],"img":"img/p46.webp"},{"id":"47","cat":8,"name":"Maracujá ao Leite 500ml","desc":"","price":14,"variants":[],"img":"img/p47.webp"},{"id":"48","cat":9,"name":"Cachorro-quente de salsicha","desc":"Pao, salsicha, milho, ervilha, batata palha, ovo de codorna, ketchup, maionese, molho verde.","price":12,"variants":[],"old":15,"new":true,"img":"img/p48.webp"},{"id":"49","cat":9,"name":"Duplo de salsicha","desc":"","price":13,"variants":[],"img":"img/p49.webp"},{"id":"50","cat":9,"name":"Cachorro-quente de linguiça","desc":"Pao, linguica, ovo de codorna, batata palha, milho ervilha, ketchup, maionese molho verde.","price":13,"variants":[],"img":"img/p50.webp"},{"id":"51","cat":9,"name":"Duplo linguiça","desc":"","price":16,"variants":[],"img":"img/p51.webp"},{"id":"52","cat":9,"name":"Cachorro-quente misto","desc":"Pao, salsicha, linguica, ovo de codorna, milho, ervilha, batata palha, molhos","price":15,"variants":[],"img":"img/p52.webp"}]};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=Object.fromEntries(DATA.items.map(i=>[i.id,i]));
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const fallback=it=>it.cat===0?'img/f3-sm.webp':'img/f2-sm.webp';
+const image=it=>it.img||fallback(it);
+const genericDesc=it=>{
+ if(it.desc)return it.desc;
+ if(it.cat===2)return 'Petisco para acompanhar seu lanche ou compartilhar.';
+ if(it.cat===8)return 'Bebida para acompanhar seu pedido.';
+ return 'Opção de cachorro-quente do cardápio Reobote.';
+};
+let cart={},active='all',lastFocus=null,toastTimer,deferredInstall=null;
+function load(){
+ try{const saved=JSON.parse(localStorage.getItem('reobote-cart-v1')||'{}');
+ for(const [k,q] of Object.entries(saved)){const [id,v]=k.split(':');const it=byId[id];if(it&&Number.isInteger(q)&&q>0&&q<=99&&((it.variants.length&&v!==undefined&&it.variants[Number(v)])||(!it.variants.length&&v===undefined)))cart[k]=q;}
+ }catch(e){}
+}
+function save(){try{localStorage.setItem('reobote-cart-v1',JSON.stringify(cart))}catch(e){}}
+function line(k){const [id,v]=k.split(':');const it=byId[id];const variant=v!==undefined?it.variants[Number(v)]:null;return {key:k,it,qty:cart[k]||0,price:variant?variant.price:it.price,name:it.name+(variant?' ('+variant.name+')':'')};}
+function lines(){return Object.keys(cart).filter(k=>cart[k]>0).map(line)}
+function count(){return lines().reduce((s,l)=>s+l.qty,0)}
+function sum(){return lines().reduce((s,l)=>s+l.qty*l.price,0)}
+function qty(id){return lines().filter(l=>l.it.id===id).reduce((s,l)=>s+l.qty,0)}
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const value=n=>{const el=$('#orderForm').elements[n];return el?String(el.value).trim():''};
+
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1800)}
+function controls(k,q,name,product=false){
+ const attr=product?'data-product':'data-key';
+ return '<div class="stepper"><button type="button" '+attr+'="'+esc(k)+'" data-delta="-1" aria-label="Remover '+esc(name)+'" '+(q?'':'disabled')+'>−</button><output aria-label="Quantidade">'+q+'</output><button type="button" class="plus" '+attr+'="'+esc(k)+'" data-delta="1" aria-label="Adicionar '+esc(name)+'">+</button></div>';
+}
+function renderTabs(){
+ $('#tabs').innerHTML=[['all','Todos'],...DATA.categories.map((c,i)=>[String(i),c])].map(([id,c])=>'<button class="tab '+(active===id?'active':'')+'" data-cat="'+id+'" aria-pressed="'+(active===id)+'">'+esc(c)+'</button>').join('');
+}
+function card(it,n){
+ const q=qty(it.id),d=genericDesc(it);
+ return '<article class="product '+(q?'in-cart':'')+'" data-card="'+it.id+'" style="--n:'+Math.min(n,6)+'"><div class="ph"><img src="'+image(it)+'" alt="'+esc(it.name)+'" loading="'+(n<4?'eager':'lazy')+'" width="108" height="112">'+(it.img?'':'<span class="illustrative">Foto ilustrativa</span>')+'</div><div class="details">'+(it.old?'<span class="tag">Promoção</span>':it.new?'<span class="tag">Novidade</span>':'')+'<h3>'+esc(it.name)+'</h3><p class="desc">'+esc(d)+'</p>'+(d.length>85?'<button class="more" data-more aria-expanded="false">Ver mais</button>':'')+'<div class="buy"><span class="price">'+(it.variants.length?'<small>A partir de</small>':'')+(it.old?'<del>'+money(it.old)+'</del>':'')+money(it.price)+'</span>'+controls(it.id,q,it.name,true)+'</div></div></article>';
+}
+function renderMenu(){
+ const q=norm($('#search').value.trim());
+ const found=DATA.items.filter(it=>(active==='all'||String(it.cat)===active)&&(!q||norm(it.name+' '+genericDesc(it)+' '+DATA.categories[it.cat]).includes(q)));
+ $('#menuTitle').textContent=q?'Resultado da busca':active==='all'?'Nosso cardápio':DATA.categories[Number(active)];
+ $('#menuCount').textContent=found.length+(found.length===1?' item':' itens');
+ if(!found.length){$('#products').innerHTML='<div class="empty"><div class="big">🍔</div><p>Nenhum item encontrado.</p><button class="primary" id="resetSearch">Ver todo o cardápio</button></div>';$$('.count').forEach(updateBadge);return;}
+ let n=0;
+ $('#products').innerHTML=DATA.categories.map((c,ci)=>{
+ const group=found.filter(i=>i.cat===ci);if(!group.length)return '';
+ return '<section class="category">'+(active==='all'?'<h3 class="cat-title">'+esc(c)+'</h3>':'')+'<div class="products">'+group.map(it=>card(it,n++)).join('')+'</div></section>';
+ }).join('');
+}
+function updateBadge(el){const n=count();el.textContent=n;el.hidden=!n}
+function selectCat(cat,scroll=true){
+ active=cat;renderTabs();renderMenu();
+ const tab=$('.tab.active');
+ if(tab){const box=$('#tabs');box.scrollTo({left:tab.offsetLeft-box.clientWidth/2+tab.offsetWidth/2,behavior:reduced.matches?'auto':'smooth'});}
+ if(scroll){const y=$('#cardapio').getBoundingClientRect().top+scrollY-$('#top').offsetHeight-$('#tabs').offsetHeight-28;if(scrollY>y||cat==='all')window.scrollTo({top:Math.max(0,y),behavior:reduced.matches?'auto':'smooth'});}
+}
+function fly(button,it){
+ if(reduced.matches||!button)return;
+ const start=button.getBoundingClientRect(),end=$('#cart').classList.contains('open')?null:$('#headerCart').getBoundingClientRect();
+ if(!end)return;
+ const img=document.createElement('img');img.src=image(it);img.className='fly';img.alt='';img.style.left=(start.left)+'px';img.style.top=(start.top)+'px';document.body.appendChild(img);
+ const anim=img.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:'translate('+(end.left-start.left)*.45+'px,'+((end.top-start.top)*.45-70)+'px) scale(.8)',opacity:1,offset:.5},{transform:'translate('+(end.left-start.left)+'px,'+(end.top-start.top)+'px) scale(.25)',opacity:.2}],{duration:650,easing:'cubic-bezier(.4,0,.2,1)'});
+ anim.onfinish=()=>img.remove();
+}
+function change(k,d,button){
+ const next=Math.min(99,Math.max(0,(cart[k]||0)+d));
+ if(next)cart[k]=next;else delete cart[k];
+ const it=byId[k.split(':')[0]];
+ if(d>0)fly(button,it);
+ $('#sent').hidden=true;
+ save();sync();
+}
+function sync(){
+ const n=count(),total=sum();
+ $$('[data-card]').forEach(c=>{
+ const it=byId[c.dataset.card],q=qty(it.id);
+ c.classList.toggle('in-cart',q);
+ const s=c.querySelector('.stepper');
+ if(s.querySelector('output').textContent!==String(q)){s.outerHTML=controls(it.id,q,it.name,true);}
+ });
+ $$('.count').forEach(updateBadge);
+ $('#floatCount').textContent=n;$('#floatTotal').textContent=money(total);
+ $('#floating').classList.toggle('show',n>0);
+ $('#floatMode').textContent=n+(n===1?' item':' itens')+' · envio pelo WhatsApp';
+ if(n&&!reduced.matches){const f=$('#floating');f.classList.remove('bump');void f.offsetWidth;f.classList.add('bump')}
+ $('#cartItems').innerHTML=n?lines().map(l=>'<div class="cart-item"><img src="'+image(l.it)+'" alt="" width="54" height="54"><div class="ci-info"><b>'+esc(l.name)+'</b><span>'+money(l.price*l.qty)+'</span></div>'+controls(l.key,l.qty,l.name)+'</div>').join(''):'<div class="empty"><div class="big">🍔</div><p>Seu carrinho está vazio.</p><button type="button" class="primary" data-back>Escolher meus lanches</button></div>';
+ $('#clear').hidden=!n;
+ $('#subtotal').textContent=money(total);$('#total').textContent=money(total);$('#finishTotal').textContent=money(total);
+ $('#finish').disabled=!n;
+ updateForm();
+}
+function updateForm(){
+ const delivery=value('mode')==='Entrega',pay=value('payment');
+ $('#addressFields').hidden=!delivery;$('#pickup').hidden=delivery;
+ $('#cashFields').hidden=pay!=='Dinheiro';
+ $('#changeField').hidden=!(pay==='Dinheiro'&&value('changeMode')==='yes');
+ $('#deliveryLabel').textContent=delivery?'Entrega':'Retirada na loja';
+ $('#deliveryFee').textContent=delivery?'A confirmar pela loja':'Sem taxa de entrega';
+ $('#feeNote').textContent=(delivery?'A taxa de entrega será confirmada pela Reobote no WhatsApp. ':'')+'Pedido mínimo de R$ 15,00.';
+ $('#totalLabel').textContent=delivery?'Total dos itens':'Total';
+}
+function setNav(){document.documentElement.style.setProperty?0:0;$('#tabs').style.top=(28+$('#top').offsetHeight)+'px'}
+function openCart(){
+ if($('#cart').classList.contains('open'))return;
+ lastFocus=document.activeElement;
+ $('#cart').inert=false;$('#cart').classList.add('open');$('#cart').setAttribute('aria-hidden','false');$('#overlay').classList.add('open');
+ document.body.classList.add('lock');$('#app').inert=true;$('#floating').inert=true;
+ $('#cartScroll').scrollTop=0;
+ history.pushState({cart:true},'',location.pathname+location.search);
+ setTimeout(()=>$('#back').focus({preventScroll:true}),80);
+}
+function closeCart(fromPop=false){
+ if(!$('#cart').classList.contains('open'))return;
+ $('#cart').classList.remove('open');$('#cart').setAttribute('aria-hidden','true');$('#cart').inert=true;$('#overlay').classList.remove('open');
+ document.body.classList.remove('lock');$('#app').inert=false;$('#floating').inert=false;
+ if(!fromPop&&history.state?.cart)history.back();
+ if(lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true});
+}
+function chooseSize(it,button){
+ $('#sizeTitle').textContent=it.name+' · escolha o tamanho';
+ $('#sizes').innerHTML=it.variants.map((v,i)=>'<button class="size" data-size="'+it.id+':'+i+'"><span>'+esc(v.name)+'</span><span>'+money(v.price)+'</span></button>').join('');
+ $('#sizeDialog').showModal();
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.matches('[data-open-cart]'))openCart();
+ else if(t.matches('[data-back]'))closeCart();
+ else if(t.matches('[data-close]'))t.closest('dialog').close();
+ else if(t.dataset.cat!==undefined)selectCat(t.dataset.cat);
+ else if(t.hasAttribute('data-more')){const d=t.parentElement.querySelector('.desc');const ex=d.classList.toggle('expanded');t.textContent=ex?'Ver menos':'Ver mais';t.setAttribute('aria-expanded',String(ex));}
+ else if(t.dataset.size){$('#sizeDialog').close();change(t.dataset.size,1,$('#headerCart'));}
+ else if(t.dataset.product){
+ const it=byId[t.dataset.product],d=Number(t.dataset.delta);
+ if(it.variants.length){
+ if(d>0)chooseSize(it,t);
+ else{const keys=Object.keys(cart).filter(k=>k.startsWith(it.id+':'));if(keys.length)change(keys[keys.length-1],-1,t);}
+ }else change(it.id,d,t);
+ }else if(t.dataset.key)change(t.dataset.key,Number(t.dataset.delta),t);
+ else if(t.id==='resetSearch'){$('#search').value='';selectCat('all',false);}
+});
+$('#back').onclick=()=>closeCart();$('#overlay').onclick=()=>closeCart();
+window.addEventListener('popstate',()=>closeCart(true));
+$('#clear').onclick=()=>{cart={};save();sync();$('#sent').hidden=true;};
+$('#search').addEventListener('input',()=>{if($('#search').value.trim()&&active!=='all'){active='all';renderTabs();}renderMenu();});
+$('#heroCombo').onclick=()=>{$('#search').value='';selectCat('4');const y=$('#cardapio').getBoundingClientRect().top+scrollY-$('#top').offsetHeight-$('#tabs').offsetHeight-28;window.scrollTo({top:y,behavior:reduced.matches?'auto':'smooth'});};
+$('#orderForm').addEventListener('change',updateForm);
+$('#orderForm').addEventListener('input',e=>{e.target.closest('.field')?.classList.remove('invalid');$('#error').hidden=true;});
+document.addEventListener('keydown',e=>{
+ if($$('dialog[open]').length)return;
+ if(!$('#cart').classList.contains('open'))return;
+ if(e.key==='Escape')closeCart();
+ if(e.key==='Tab'){
+ const f=[...$('#cart').querySelectorAll('button:not(:disabled),input:not(:disabled),textarea,a[href]')].filter(el=>el.getClientRects().length);
+ if(!f.length)return;
+ if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus();}
+ else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus();}
+ }
+});
+function parseMoney(s){
+ s=s.replace(/R\$|\s/g,'');
+ if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');
+ return /^\d+(\.\d{1,2})?$/.test(s)?Number(s):NaN;
+}
+function showError(msg,selector){
+ const el=selector&&$(selector);
+ $('#error').textContent=msg;$('#error').hidden=false;
+ $$('.field.invalid').forEach(f=>f.classList.remove('invalid'));
+ if(el){el.closest('.field')?.classList.add('invalid');el.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true});}
+ else $('#cartScroll').scrollTo({top:0,behavior:reduced.matches?'auto':'smooth'});
+}
+function buildMessage(){
+ const delivery=value('mode')==='Entrega',pay=value('payment');
+ const out=['*Novo pedido — Reobote Burguer*','', '*Pedido:*'];
+ for(const l of lines())out.push(l.qty+'x '+l.name+' — '+money(l.qty*l.price));
+ out.push('','*Total dos itens:* '+money(sum()),delivery?'*Entrega:* taxa a confirmar pela loja':'*Retirada na loja:* sem taxa de entrega','','*Nome:* '+value('name'),'*Recebimento:* '+value('mode'));
+ if(delivery){
+ out.push('*Endereço:* '+value('address')+', '+value('number'),'*Bairro:* '+value('bairro'));
+ if(value('complement'))out.push('*Complemento:* '+value('complement'));
+ }
+ out.push('*Pagamento:* '+pay);
+ if(pay==='Dinheiro')out.push(value('changeMode')==='yes'?'*Troco para:* '+money(parseMoney(value('change'))):'*Troco:* não precisa');
+ if(value('obs'))out.push('*Observações:* '+value('obs'));
+ return out.join('\n');
+}
+$('#orderForm').addEventListener('submit',e=>{
+ e.preventDefault();$('#error').hidden=true;
+ if(!count())return showError('Adicione pelo menos um item ao pedido.');
+ if(sum()<15)return showError('O pedido mínimo é de R$ 15,00. Adicione mais '+money(15-sum())+' em itens.');
+ if(value('name').length<2)return showError('Informe seu nome.','#name');
+ if(value('mode')==='Entrega'){
+ if(!value('address'))return showError('Informe a rua para entrega.','#address');
+ if(!value('number'))return showError('Informe o número ou S/N.','#number');
+ if(!value('bairro'))return showError('Informe o bairro para entrega.','#bairro');
+ }
+ const pay=value('payment');
+ if(!pay){showError('Escolha a forma de pagamento.');const p=$('input[name=payment]');p.scrollIntoView({block:'center',behavior:reduced.matches?'auto':'smooth'});p.focus({preventScroll:true});return;}
+ if(pay==='Dinheiro'&&value('changeMode')==='yes'){
+ const c=parseMoney(value('change'));
+ if(!Number.isFinite(c)||c<sum())return showError('Informe um valor para troco igual ou maior que o total dos itens.','#change');
+ }
+ const url='https://wa.me/5521965382229?text='+encodeURIComponent(buildMessage());
+ $('#sentLink').href=url;$('#sent').hidden=false;
+ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ if(standalone){window.location.href=url;}
+ else{const w=window.open(url,'_blank');if(w)w.opener=null;else window.location.href=url;}
+});
+
+const slides=[['img/f6-sm.webp','X-burguer da Reobote Burguer'],['img/f2-sm.webp','Combos da Reobote Burguer'],['img/f3-sm.webp','Chicken salad da Reobote Burguer']];
+let slide=0;
+function setSlide(i){slide=i;const im=$('#heroImg');im.src=slides[i][0];im.alt=slides[i][1];if(!reduced.matches)im.animate?im.animate([{opacity:.2},{opacity:1}],{duration:500}):0; $$('#heroDots button').forEach((b,j)=>{b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',String(j===i));});}
+$('#heroDots').innerHTML=slides.map((s,i)=>'<button aria-label="Mostrar foto '+(i+1)+'" class="'+(i===0?'active':'')+'" aria-pressed="'+(i===0)+'"></button>').join('');
+$$('#heroDots button').forEach((b,i)=>b.onclick=()=>setSlide(i));
+setInterval(()=>{if(!document.hidden&&!reduced.matches&&!$('#cart').classList.contains('open'))setSlide((slide+1)%slides.length)},5000);
+
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;});
+async function install(){
+ if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;return;}
+ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ $('#installText').textContent=standalone?'O app da Reobote já está instalado neste celular.':ios?'No Safari, toque em Compartilhar e depois em "Adicionar à Tela de Início". Se abriu este link pelo WhatsApp ou Instagram, abra primeiro no Safari.':'Abra o menu do navegador (⋮) e toque em "Instalar aplicativo" ou "Adicionar à tela inicial". Se abriu pelo WhatsApp ou Instagram, abra primeiro no Chrome ou Safari.';
+ $('#installDialog').showModal();
+}
+$('#installBtn').onclick=install;$('#installTop').onclick=install;
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{}));
+load();renderTabs();renderMenu();sync();setNav();window.addEventListener('resize',setNav);
+</script>
+</body>
+</html>
